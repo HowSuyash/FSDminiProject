@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="Style1.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🌤️ Weather Forecast</h1>
+      <p>Real-time weather information at your fingertips</p>
+    </div>
+
+
+    <div class="search-card card">
+      <form class="search-form">
+        <input 
+          type="text" 
+          placeholder="Enter city name (e.g., London, New York, Tokyo)"
+        />
+        <button type="button">Search</button>
+      </form>
+    </div>
+
+
+    <div class="weather-container">
+      <div class="card current-weather">
+        <div class="city-name">Delhi, IN</div>
+        <div class="weather-main">
+          <div class="weather-icon">❄️</div>
+          <div class="temp-display">
+            <div class="temperature">8°C</div>
+            <div class="condition">Light Snow</div>
+          </div>
+        </div>
+        <div class="weather-details">
+          <div class="detail-item">
+            <div class="detail-label">Feels Like</div>
+            <div class="detail-value">4°C</div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-label">Humidity</div>
+            <div class="detail-value">72%</div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-label">Wind Speed</div>
+            <div class="detail-value">5.2 m/s</div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-label">Pressure</div>
+            <div class="detail-value">1013 hPa</div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="card forecast-section">
+        <h2>5-Day Forecast</h2>
+        <div class="forecast-grid">
+          <div class="forecast-day">
+            <div class="forecast-day-name">Fri</div>
+            <div class="forecast-day-icon">❄️</div>
+            <div class="forecast-day-temp">8°C</div>
+          </div>
+          <div class="forecast-day">
+            <div class="forecast-day-name">Sat</div>
+            <div class="forecast-day-icon">⛅</div>
+            <div class="forecast-day-temp">12°C</div>
+          </div>
+          <div class="forecast-day">
+            <div class="forecast-day-name">Sun</div>
+            <div class="forecast-day-icon">☀️</div>
+            <div class="forecast-day-temp">15°C</div>
+          </div>
+          <div class="forecast-day">
+            <div class="forecast-day-name">Mon</div>
+            <div class="forecast-day-icon">🌤️</div>
+            <div class="forecast-day-temp">14°C</div>
+          </div>
+          <div class="forecast-day">
+            <div class="forecast-day-name">Tue</div>
+            <div class="forecast-day-icon">☁️</div>
+            <div class="forecast-day-temp">10°C</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="info-section">
+      <h2>📊 About This Application</h2>
+      <p>
+        This Weather Forecast application provides a beautiful interface for displaying weather information. 
+        With a modern, responsive design, it showcases current weather conditions and a 5-day forecast.
+      </p>
+      <div class="features-list">
+        <div class="feature-item">
+          <strong>✓ Current Weather Display</strong>
+          Shows temperature, humidity, wind speed, and atmospheric pressure
+        </div>
+        <div class="feature-item">
+          <strong>✓ 5-Day Forecast</strong>
+          Next 5 days weather prediction with temperature and weather conditions
+        </div>
+        <div class="feature-item">
+          <strong>✓ Beautiful Design</strong>
+          Modern gradient background with clean, professional card layouts
+        </div>
+        <div class="feature-item">
+          <strong>✓ Responsive Layout</strong>
+          Works seamlessly on desktop, tablet, and mobile devices
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
